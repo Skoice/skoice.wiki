@@ -106,3 +106,8 @@ you should receive another private DM that looks like
 and a in games message that looks like
 
 You have been linked correctly! You linked your account with member: Discord#Account
+
+
+## Issues
+
+If you have any issues please contact us at [our discord](https://discord.gg/h3Tgccc)
