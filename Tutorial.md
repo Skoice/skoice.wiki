@@ -21,7 +21,26 @@ then the folder `plugins/Skoice` should have been created
 Make sure you have a discord bot with bot intents enabled
 
 To create a bot, head to the [Discord API page](https://discord.com/developers/applications)
-https://rowisabeast.com/image/mm10wids.png
-http://home.rowisabeast.com/image/mm10wids.png
+![New Application](https://rowisabeast.com/image/mm10wids.png)
+
+Click `New Application`
+Name it `Skoice`
+![Name it Skoice](https://rowisabeast.com/image/nllktffs.png)
+Press `Create`
+
+On the left side, it might be under the menu icon, click `Bot`
+![Click bot](https://rowisabeast.com/image/3i1glo9x.png)
+then `Add Bot`
+then `Yes, do it!`
+
+Scroll down until you see `Privileged Gateway Intents`
+Enable both `PRESENCE INTENT` and `SERVER MEMBERS INTENT`
+![Privileged Gateway Intents](https://rowisabeast.com/image/c25b01y2.png)
+
+then press `Save Changes`
+![Save changes](https://rowisabeast.com/image/1bfqlpxr.png)
+
+Now copy and save the `TOKEN`
+![Copy token](https://rowisabeast.com/image/nj8u1k03.png)
 
 ## Setup
