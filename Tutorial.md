@@ -9,6 +9,7 @@ Or if available from [releases](https://github.com/carlodrift/skoice/releases)
 After you upload the plugin into your `plugins` folder, restart the server
 
 If no fatal errors accrue except
+
 `No bot token, edit the data.yml to add token`
 
 `No bot mainVoiceChannelID, edit the data.yml to add mainVoiceChannelID`
