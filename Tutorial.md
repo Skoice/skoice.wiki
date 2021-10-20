@@ -102,6 +102,7 @@ then paste that into the Minecraft chat, then press enter
 you should receive another private DM that looks like
 
 ✅| Verification successfully, you have linked your account with Mc account: MinecraftUsername
+
 and a in games message that looks like
 
 You have been linked correctly! You linked your account with member: Discord#Account
