@@ -14,6 +14,7 @@ If no fatal errors accrue except
 
 `No bot mainVoiceChannelID, edit the data.yml to add mainVoiceChannelID`
 
+
 then the folder `plugins/Skoice` should have been created
 
 ## Pre-Setup
