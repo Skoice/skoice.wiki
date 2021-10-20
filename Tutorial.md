@@ -10,6 +10,7 @@ After you upload the plugin into your `plugins` folder, restart the server
 
 If no fatal errors accrue except
 `No bot token, edit the data.yml to add token`
+
 `No bot mainVoiceChannelID, edit the data.yml to add mainVoiceChannelID`
 
 then the folder `plugins/Skoice` should have been created
