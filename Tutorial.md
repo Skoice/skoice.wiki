@@ -33,6 +33,7 @@ On the left side, it might be under the menu icon, click `Bot`
 then `Add Bot`
 then `Yes, do it!`
 
+### Privileged Gateway Intents
 Scroll down until you see `Privileged Gateway Intents`
 Enable both `PRESENCE INTENT` and `SERVER MEMBERS INTENT`
 ![Privileged Gateway Intents](https://rowisabeast.com/image/c25b01y2.png)
