@@ -2,8 +2,7 @@
 ***
 
 ## Download
-You can download the latest jar from [Here](https://plimbocraft.com/skoice-two/php/latest.php)
-Or if available from [releases](https://github.com/carlodrift/skoice/releases)
+You can download the latest version from https://www.spigotmc.org/resources/skoice-proximity-voice-chat.82861/
 
 ## Install
 After you upload the plugin into your `plugins` folder, restart the server
