@@ -17,7 +17,6 @@ If no fatal errors accrue except
 then the folder `plugins/Skoice` should have been created
 
 ## Pre-Setup
-Make sure you have a discord bot with bot intents enabled
 
 To create a bot, head to the [Discord API page](https://discord.com/developers/applications)
 ![New Application](https://rowisabeast.com/image/mm10wids.png)
