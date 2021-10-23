@@ -32,14 +32,6 @@ On the left side, it might be under the menu icon, click `Bot`
 then `Add Bot`
 then `Yes, do it!`
 
-### Privileged Gateway Intents
-Scroll down until you see `Privileged Gateway Intents`
-Enable both `PRESENCE INTENT` and `SERVER MEMBERS INTENT`
-![Privileged Gateway Intents](https://rowisabeast.com/image/c25b01y2.png)
-
-then press `Save Changes`
-![Save changes](https://rowisabeast.com/image/1bfqlpxr.png)
-
 Now copy and save the `TOKEN` into the `token: "TokenHere"` in the config
 ![Copy token](https://rowisabeast.com/image/nj8u1k03.png)
 
