@@ -1,0 +1,31 @@
+# Errors
+When a Error pops up while running Skoice v2+, looks like:
+![Internal Error](https://rowisabeast.com/image/es07i8vx.png)
+
+## Where to find the Error
+In your Minecraft Server files, go to `logs/latest.log`
+
+## Quick Fix
+Make sure your config is filled out, and correct.
+Most people place the category ID in the `mainVoiceChannelID` value and vice versa.
+
+# What isn't a Error
+The plugin is meant to `Server Mute` you, this isn't a error.
+
+# Common Questions
+
+## Config
+The `mainVoiceChannelID` is the ID of the voice channel you want as the lobby/hub
+The `categoryID` is the ID of the category you want the voice channels to be created in
+
+The `verticalStrength` is the vertical distance between 2 player before they get connect in Discord
+The `horizontalStrength` is the horizontal distance between 2 player before they get connect in Discord
+
+The `falloff` is the [verticalStrength or horizontalStrength] + falloff before getting disconnected
+
+Explanation: 
+green: first communication start radius
+red: max distance before communication lost
+![Pic](https://media.discordapp.net/attachments/770390193567432714/904760590902378496/ex.png)
+Thank you `Epochal#9033`
+
