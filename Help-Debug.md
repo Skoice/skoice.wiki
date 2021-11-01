@@ -45,4 +45,5 @@ Thank you `Epochal#9033`
 # Thanks!
 Thanks to:
 Epochal#9033 | For [Explanation](https://github.com/carlodrift/skoice/wiki/Help-Debug#explanation)
+
 destiny#0002 | For Picture in [Errors](https://github.com/carlodrift/skoice/wiki/Help-Debug#errors)
