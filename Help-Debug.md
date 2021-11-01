@@ -11,6 +11,11 @@ Most people place the category ID in the `mainVoiceChannelID` value and vice ver
 
 Restart your Minecraft Server.
 
+Newer versions of Skoice might not work with older Skoice version's config.
+You can always get the latest versions config outline from [Here!](https://github.com/carlodrift/skoice/blob/main/src/main/resources/data.yml).
+
+Everything in your `data.yml` has to have a value
+
 # What isn't a Error
 The plugin is meant to `Server Mute` you, this isn't a error.
 
