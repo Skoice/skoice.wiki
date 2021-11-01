@@ -21,6 +21,13 @@ The plugin is meant to `Server Mute` you, this isn't a error.
 
 # Common Questions
 
+## Commands
+`*link [MinecraftUsername]` Use in the discord server. | Run this first
+
+`/link [Code]` use in Minecraft | Put the code you got from the first command
+
+`/unlink` use in Minecraft | Unlinks your MC and Discord accounts.
+
 ## Config
 The `mainVoiceChannelID` is the ID of the voice channel you want as the lobby/hub
 
