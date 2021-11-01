@@ -31,7 +31,7 @@ The `horizontalStrength` is the horizontal distance between 2 player before they
 
 The `falloff` is the [verticalStrength or horizontalStrength] + falloff before getting disconnected
 
-Explanation: 
+### Explanation: 
 
 green: first communication start radius
 
@@ -41,3 +41,8 @@ red: max distance before communication lost
 
 Thank you `Epochal#9033`
 
+
+# Thanks!
+Thanks to:
+Epochal#9033 | For 
+destiny#0002 | For Picture in [Errors](https://github.com/carlodrift/skoice/wiki/Help-Debug#errors)
