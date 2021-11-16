@@ -5,6 +5,9 @@ When a Error pops up while running Skoice v2+, looks like:
 ## Where to find the Error
 In your Minecraft Server files, go to `logs/latest.log`
 
+## Where to find the config
+In files `plugins/Skoice/data.yml`
+
 ## Quick Fix
 Make sure your config is filled out, and correct.
 Most people place the category ID in the `mainVoiceChannelID` value and vice versa.
