@@ -56,7 +56,7 @@ Make sure your Minecraft server is up and running with no Skoice errors. To link
 
 You should receive a private message from your bot with a code. Copy the command and paste it into the Minecraft chat. Press enter.
 
-You should receive another private message (`✅| Verification successfully, you have linked your account with Mc account: ...`) and an in-game message (`You have been linked correctly! You linked your account with member: ...`). Well done! You are linked and are now able to use the proximity voice chat with anybody who has linked their account too.
+You should receive another private message (`✅| Verification successfully, you have linked your account with Mc account: ...`) and an in-game message (`You have been linked correctly! You linked your account with member: ...`). Well done! You have linked your account and are now able to use the proximity voice chat with anybody who has linked their account too.
 
 ## Issues
 If you have any issues, you may want to join [our Discord server](https://discord.gg/h3Tgccc).
