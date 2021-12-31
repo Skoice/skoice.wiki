@@ -37,10 +37,10 @@ Make a new tab and paste the URL.
 Under `ADD TO SERVER`, select the server you want to add this bot to. Then, press `Authorize` and `I am human`. Once you see `Authorized`, you can close this tab.
 ![Add to server](https://rowisabeast.com/image/0485yox2.png)
 
+## Setup
 Now, you need to enable Developer Mode in the Discord Client in order to fill out the remaining fields of the configuration file and make your bot online. If you haven't yet enabled it, click the ⚙️ next to your name in the bottom left. Under `APP SETTINGS`, click `Advanced` and press the slider next to `Developer Mode`.
 ![Developer Mode](https://rowisabeast.com/image/t5sc2yyx.png)
 
-## Setup
 Right-click the voice channel you want to use as a lobby to use the proximity voice chat (**it must be in a category**) and press `Copy ID`. Then, paste it into the `mainVoiceChannelID: "voiceChannelIDhere"` field of the configuration file.
 ![mainVoiceChannelID](https://rowisabeast.com/image/vy8we9wy.png)
 
