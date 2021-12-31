@@ -4,7 +4,7 @@ You can download the latest version of Skoice [here](https://www.spigotmc.org/re
 ## Install
 After you upload the plugin into your `plugins` folder, restart your Minecraft server.
 
-If no fatal error occurs (except `No bot token, edit the data.yml to add token`), you could now be able to find this file: `plugins/Skoice/data.yml`. Open it and follow this tutorial to fill it out.
+If no fatal error occurs (except `No bot token, edit the data.yml to add token`), you should now be able to find this file: `plugins/Skoice/data.yml`. Open it and follow this tutorial to fill it out.
 
 ## Bot Creation
 To create a bot, head to the [Discord API page](https://discord.com/developers/applications).
