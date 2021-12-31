@@ -1,5 +1,5 @@
 ## Download
-You can download the latest version from https://www.spigotmc.org/resources/skoice-proximity-voice-chat.82861/.
+You can download the latest version of Skoice [here](https://www.spigotmc.org/resources/skoice-proximity-voice-chat.82861/).
 
 ## Install
 After you upload the plugin into your `plugins` folder, restart your Minecraft server.
@@ -51,7 +51,7 @@ The `distance` field doesn't need to be modified since default values should be 
 
 You're done! Now, restart your Minecraft server.
 
-## Linking
+## Linking Process
 Make sure your Minecraft server is up and running with no Skoice errors. To link your Discord account to Minecraft, head to the Discord Server you invited the Skoice bot to, **join the voice channel used by Skoice as a lobby** and type `*link` followed by your Minecraft username in a text channel.
 
 You should receive a private message from your bot with a code. Copy the command and paste it into the Minecraft chat. Press enter.
