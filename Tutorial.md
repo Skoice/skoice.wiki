@@ -37,7 +37,7 @@ Make a new tab and paste the URL.
 Under `ADD TO SERVER`, select the server you want to add this bot to. Then, press `Authorize` and `I am human`. Once you see `Authorized`, you can close this tab.
 ![Add to server](https://rowisabeast.com/image/0485yox2.png)
 
-Now, you need to enable Developer Mode in the Discord Client in order to fill out the remaining fields of the configuration file. If you haven't yet enabled it, click the ⚙️ next to your name in the bottom left. Under `APP SETTINGS`, click `Advanced` and press the slider next to `Developer Mode`.
+Now, you need to enable Developer Mode in the Discord Client in order to fill out the remaining fields of the configuration file and make your bot online. If you haven't yet enabled it, click the ⚙️ next to your name in the bottom left. Under `APP SETTINGS`, click `Advanced` and press the slider next to `Developer Mode`.
 ![Developer Mode](https://rowisabeast.com/image/t5sc2yyx.png)
 
 ## Setup
