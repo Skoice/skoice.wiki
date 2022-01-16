@@ -19,7 +19,7 @@ On the left side, click `Bot`, then `Add Bot` and `Yes, do it!`.
 Now, under `TOKEN`, click `Copy` and paste the token into the `token: "TokenHere"` field of the configuration file.
 ![Copy token](https://rowisabeast.com/image/nj8u1k03.png)
 
-Your bot is now ready! It's time to invite it to your Discord server. On the left side, head to `OAuth2`.
+Your bot is now ready! It's time to invite it to your Discord server. On the left side, head to `OAuth2` -> `URL Generator`
 ![Head to OAuth2](https://rowisabeast.com/image/hf4tkynd.png)
 
 Under `SCOPES`, press `bot`.
