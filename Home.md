@@ -1,4 +1,4 @@
-## Creating a Discord Bot for Skoice
+# Creating a Discord Bot for Skoice
 
 > Note: We highly encourage you to follow these few steps very thoroughly in order to get Skoice working properly.
 
@@ -35,10 +35,10 @@ You now have access to a freshly generated token. Copy it and follow the instruc
 
 > Note: A token is **secret** and should **never** be shared to anyone. Please note that Skoice developers do not have access to it.
 
-## Getting Help
+# Getting Help
 
 If you are experiencing any issues with Skoice, you may want to [join our Discord server](https://discord.gg/h3Tgccc).
 
-## Donating
+# Donating
 
 Keep in mind that Skoice is a free software. If you like it, you can help us by [donating](https://paypal.me/whitelines).
