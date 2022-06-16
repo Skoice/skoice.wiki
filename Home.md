@@ -1,4 +1,4 @@
-## Instructions
+## Creating a Discord Bot for Skoice
 
 > Note: We highly encourage you to follow these few steps very thoroughly in order to get Skoice working properly.
 
