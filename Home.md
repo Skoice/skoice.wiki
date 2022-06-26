@@ -30,7 +30,7 @@ To do so, head to `Bot`, click `Reset Token`, then press `Yes, do it!`.
 
 You now have access to a freshly generated token. Copy it and follow the instructions that were sent to you on Minecraft.
 
-> Note: A token is **secret** and should **never** be shared to anyone. Please note that Skoice developers do not have access to it.
+> Note: A token is **secret** and should **never** be shared with anyone. Please note that Skoice developers do not have access to it.
 
 # Getting Help
 
