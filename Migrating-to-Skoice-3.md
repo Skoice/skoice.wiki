@@ -13,7 +13,7 @@
 - Copy the link under `Generated URL`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/986927870037356554/unknown.png)
 
-- Paste the link in a new tab and select the Discord server where you want to use Skoice. Press `Continue` and `Authorize`.
+- Paste the link in a new tab and select the Discord server where you are using Skoice. Press `Continue` and `Authorize`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/986928283855777862/unknown.png)
 
 You have updated your bot and it is now able to work with Skoice 3!
