@@ -17,6 +17,6 @@
 - Paste the link in a new tab and select the Discord server where you are using Skoice. Press `Continue` and `Authorize`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/986928283855777862/unknown.png)
 
-You have updated your bot and are now able to use Skoice 3!
+You have now updated your bot. Please restart your server to be able to use Skoice 3.
 
 > Note: Contrary to Skoice 2, you do not have to write anything to the plugin's files manually.
