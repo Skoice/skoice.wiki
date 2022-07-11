@@ -11,8 +11,8 @@
 - Head to `Bot`, click `Add Bot`, then press `Yes, do it!`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/986925697845063690/unknown.png)
 
-- Disable `Public Bot`, enable `Server Member Intent`, then click `Save Changes`.
-![](https://cdn.discordapp.com/attachments/331868186654015489/986927634313252884/unknown.png)
+- Disable `Public Bot`, then click `Save Changes`.
+![](https://cdn.discordapp.com/attachments/331868186654015489/992527398308429844/unknown.png)
 
 - Head to `OAuth2`, in the `URL Generator` section. Under `Scopes`, select `bot` and `applications.commands`. Afterwards, under `Bot Permissions`, select `Administrator`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/986927849216827412/unknown.png)
@@ -26,7 +26,7 @@
 You have now invited your whole new bot to your Discord server! You now have to retrieve its token to continue the configuration process.
 
 To do so, head to `Bot`, click `Reset Token`, then press `Yes, do it!`.
-![](https://cdn.discordapp.com/attachments/331868186654015489/986968497290633256/unknown.png)
+![](https://cdn.discordapp.com/attachments/331868186654015489/992527632488988812/unknown.png)
 
 You now have access to a freshly generated token. Copy it and follow the instructions that were sent to you on Minecraft.
 
