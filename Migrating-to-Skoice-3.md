@@ -5,8 +5,8 @@
 - First, [head to your Discord Applications](https://discord.com/developers/applications) and select your bot dedicated to Skoice under `My Applications`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/991271402390949909/unknown.png)
 
-- Head to `Bot`, make sure `Public Bot` is disabled, enable `Server Member Intent`, then click `Save Changes`.
-![](https://cdn.discordapp.com/attachments/331868186654015489/986927634313252884/unknown.png)
+- Head to `Bot`, make sure `Public Bot` is disabled, then click `Save Changes`.
+![](https://cdn.discordapp.com/attachments/331868186654015489/992527398308429844/unknown.png)
 
 - Head to `OAuth2`, in the `URL Generator` section. Under `Scopes`, select `bot` and `applications.commands`. Afterwards, under `Bot Permissions`, select `Administrator`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/986927849216827412/unknown.png)
