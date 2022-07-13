@@ -14,8 +14,8 @@
 - Disable `Public Bot`, then click `Save Changes`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/992527398308429844/unknown.png)
 
-- Head to `OAuth2`, in the `URL Generator` section. Under `Scopes`, select `bot` and `applications.commands`. Afterwards, under `Bot Permissions`, select `Administrator`.
-![](https://cdn.discordapp.com/attachments/331868186654015489/986927849216827412/unknown.png)
+- Head to `OAuth2`, in the `URL Generator` section. Under `Scopes`, select `bot`. Afterwards, under `Bot Permissions`, select `Administrator`.
+![](https://cdn.discordapp.com/attachments/331868186654015489/996743097755127868/unknown.png)
 
 - Copy the link under `Generated URL`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/986927870037356554/unknown.png)
