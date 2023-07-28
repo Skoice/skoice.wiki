@@ -8,10 +8,7 @@
 - Click `New Application` and choose a name for your Discord bot. Then, press `Create`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/986925639934300160/unknown.png)
 
-- Head to `Bot`, click `Add Bot`, then press `Yes, do it!`.
-![](https://cdn.discordapp.com/attachments/331868186654015489/986925697845063690/unknown.png)
-
-- Disable `Public Bot`, then click `Save Changes`.
+- Head to `Bot`, Disable `Public Bot`, then click `Save Changes`.
 ![](https://cdn.discordapp.com/attachments/331868186654015489/992527398308429844/unknown.png)
 
 - Head to `OAuth2`, in the `URL Generator` section. Under `Scopes`, select `bot`. Afterwards, under `Bot Permissions`, select `Administrator`.
