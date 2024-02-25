@@ -11,10 +11,10 @@
 - Head to `Bot`, Disable `Public Bot`, then click `Save Changes`.
 ![public_bot](https://github.com/Skoice/skoice/assets/30211659/eca3321c-bf85-4032-a33d-3fc79c5022c8)
 
-- Head to `OAuth2`, in the `URL Generator` section. Under `Scopes`, select `bot`. Afterwards, under `Bot Permissions`, select `Administrator`.
+- Head to `OAuth2`, in the `OAuth2 URL Generator` section at the bottom of the page. Under `Scopes`, select `bot`. Afterwards, under `Bot Permissions`, select `Administrator`.
 ![url_generator](https://github.com/Skoice/skoice/assets/30211659/de48008e-65e4-4ad5-9d39-f4415e867c9b)
 
-- Copy the link under `Generated URL`.
+- Copy the link under `Generated URL` at the bottom of the page.
 ![generated_url](https://github.com/Skoice/skoice/assets/30211659/7baaa7d0-a6d0-4ef2-a384-ce29142799ee)
 
 - Paste the link in a new tab and select the Discord server where you want to use Skoice. Press `Continue` and `Authorize`.
