@@ -3,27 +3,27 @@
 > Note: We highly encourage you to follow these few steps very thoroughly in order to get Skoice working properly.
 
 - First, [head to your Discord Applications](https://discord.com/developers/applications).
-![discord_applications](https://github.com/Skoice/skoice/assets/30211659/e29c83a4-3288-4af9-94a7-e0208ee252f2)
+![discord_applications](https://github.com/Skoice/skoice/assets/30211659/84161adf-8aac-4271-9f6f-6c5e1f5aeec7)
 
 - Click `New Application` and choose a name for your Discord bot. Then, press `Create`.
-![new_application](https://github.com/Skoice/skoice/assets/30211659/2ed4c2b3-400c-4eb4-940c-c4e1dde7a383)
+![new_application](https://github.com/Skoice/skoice/assets/30211659/0fde4ede-c378-4991-b51c-8f6282aeeb3d)
 
-- Head to `Bot`, Disable `Public Bot`, then click `Save Changes`.
-![public_bot](https://github.com/Skoice/skoice/assets/30211659/eca3321c-bf85-4032-a33d-3fc79c5022c8)
+- Head to `Bot`, disable `Public Bot`, then click `Save Changes`.
+![public_bot](https://github.com/Skoice/skoice/assets/30211659/1c56e18f-d04b-4769-a9e3-73ef48ca812f)
 
 - Head to `OAuth2`, in the `OAuth2 URL Generator` section at the bottom of the page. Under `Scopes`, select `bot`. Afterwards, under `Bot Permissions`, select `Administrator`.
-![url_generator](https://github.com/Skoice/skoice/assets/30211659/de48008e-65e4-4ad5-9d39-f4415e867c9b)
+![url_generator](https://github.com/Skoice/skoice/assets/30211659/edee4eb4-3286-4c3f-bad9-ac970f4030ec)
 
 - Copy the link under `Generated URL` at the bottom of the page.
-![generated_url](https://github.com/Skoice/skoice/assets/30211659/7baaa7d0-a6d0-4ef2-a384-ce29142799ee)
+![generated_url](https://github.com/Skoice/skoice/assets/30211659/f3f4aa31-b272-41f6-a2fe-f36debdd939f)
 
 - Paste the link in a new tab and select the Discord server where you want to use Skoice. Press `Continue` and `Authorize`.
-![authorize](https://github.com/Skoice/skoice/assets/30211659/6abf113f-6cc0-406e-aaad-8ea0e5c3e5f9)
+![authorize](https://github.com/Skoice/skoice/assets/30211659/7f17237d-0921-4239-8ab2-497426a7caca)
 
 You have now invited your whole new bot to your Discord server! You now have to retrieve its token to continue the configuration process.
 
 To do so, head to `Bot`, click `Reset Token`, then press `Yes, do it!`.
-![reset_token](https://github.com/Skoice/skoice/assets/30211659/4ea87428-43e1-4e1d-8438-bafe1332ddf6)
+![reset_token](https://github.com/Skoice/skoice/assets/30211659/59d7fbf3-aba5-461c-8ce1-43a86596078f)
 
 You now have access to a freshly generated token. Copy it and follow the instructions that were sent to you on Minecraft.
 
