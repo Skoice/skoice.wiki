@@ -9,6 +9,8 @@
 ![new_application](https://github.com/Skoice/skoice/assets/30211659/0fde4ede-c378-4991-b51c-8f6282aeeb3d)
 > Note: Skoice must have its own Discord bot. You cannot use an existing application.
 
+- Head to `Installation`, select `None` for `Install Link` then click `Save Changes`.
+
 - Head to `Bot`, disable `Public Bot`, then click `Save Changes`.
 ![public_bot](https://github.com/Skoice/skoice/assets/30211659/1c56e18f-d04b-4769-a9e3-73ef48ca812f)
 
