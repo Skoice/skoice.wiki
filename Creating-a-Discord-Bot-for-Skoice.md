@@ -1,4 +1,4 @@
-# Instructions
+# Instructions (including bot invitation)
 
 > Note: We highly encourage you to follow these few steps very thoroughly in order to get Skoice working properly.
 
