@@ -1,6 +1,8 @@
-# Instructions (including bot invitation)
+# Instructions
 
 > Note: We highly encourage you to follow these few steps very thoroughly in order to get Skoice working properly.
+
+## Bot Creation and Configuration
 
 - First, [head to your Discord Applications](https://discord.com/developers/applications).
 ![discord_applications](https://github.com/Skoice/skoice/assets/30211659/84161adf-8aac-4271-9f6f-6c5e1f5aeec7)
@@ -15,6 +17,8 @@
 - Head to `Bot`, disable `Public Bot`, then click `Save Changes`.
 ![public_bot](https://github.com/Skoice/skoice/assets/30211659/1c56e18f-d04b-4769-a9e3-73ef48ca812f)
 
+## Bot Invitation
+
 - Head to `OAuth2`, in the `OAuth2 URL Generator` section at the bottom of the page. Under `Scopes`, select `bot`. Afterwards, under `Bot Permissions`, select `Administrator`.
 ![url_generator](https://github.com/Skoice/skoice/assets/30211659/edee4eb4-3286-4c3f-bad9-ac970f4030ec)
 
@@ -25,6 +29,8 @@
 ![authorize](https://github.com/Skoice/skoice/assets/30211659/7f17237d-0921-4239-8ab2-497426a7caca)
 
 You have now invited your whole new bot to your Discord server! You now have to retrieve its token to continue the configuration process.
+
+## Token Retrieval
 
 To do so, head to `Bot`, click `Reset Token`, then press `Yes, do it!`.
 ![reset_token](https://github.com/Skoice/skoice/assets/30211659/59d7fbf3-aba5-461c-8ce1-43a86596078f)
