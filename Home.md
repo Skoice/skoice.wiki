@@ -1,6 +1,6 @@
 # Tutorials
 
-- [Creating a Discord Bot for Skoice](https://github.com/Skoice/skoice/wiki/Creating-a-Discord-Bot-for-Skoice-(Tooltips-Off))
+- [Creating a Discord Bot for Skoice](https://github.com/Skoice/skoice/wiki/Creating-a-Discord-Bot-for-Skoice)
 - [Migrating to Skoice 3](https://github.com/Skoice/skoice/wiki/Migrating-to-Skoice-3)
 
 # Getting Help
