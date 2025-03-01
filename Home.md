@@ -1,6 +1,7 @@
 # Tutorials
 
 - [Creating a Discord Bot for Skoice](https://github.com/Skoice/skoice/wiki/Creating-a-Discord-Bot-for-Skoice)
+- [Proxy Guide](https://github.com/Skoice/skoice/wiki/Proxy-Guide)
 - [Migrating to Skoice 3](https://github.com/Skoice/skoice/wiki/Migrating-to-Skoice-3)
 
 # Getting Help
