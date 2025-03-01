@@ -1,4 +1,4 @@
-Proxy support has been introduced in [Skoice 3.2.4](https://www.spigotmc.org/resources/skoice-proximity-voice-chat.82861/). From this version onwards, you can use a single Skoice proximity voice chat for all the Minecraft servers in your proxy.
+Proxy support has been introduced in [Skoice 3.2.4](https://www.spigotmc.org/resources/skoice-proximity-voice-chat.82861/). From this version onwards, you can use a single Skoice proximity voice chat across all Minecraft servers in your proxy.
 [Velocity](https://papermc.io/software/velocity) is the only proxy we currently support.
 
 # Instructions
